@@ -5,6 +5,10 @@ Three small Python examples test that question with synthetic data.
 
 ![Simulated latency distribution, time-frequency power and cluster map](overview.png)
 
+## tSMS behavioral analysis
+
+[Explore the tSMS project](tsms/README.md) to see how scoring windows and trial weighting affect accuracy and response-time summaries. Includes a runnable simulation and three tests.
+
 ## Run
 
 Use Python 3.12 or 3.13 in a fresh virtual environment.
